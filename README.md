@@ -1,32 +1,88 @@
-# Getting Started
+# Datacom Software Development Job Simulation
 
-To be able to run this application locally you must have the following installed.
+This repository contains my completed work for the **Datacom Software Development Job Simulation** on [Forage](https://www.theforage.com/), completed on **3 August 2026**.
 
-- [NodeJS](https://nodejs.org/en/)
-- [Yarn (package manager)](https://yarnpkg.com/getting-started/install)
+The simulation provided experience with the way a software development team reviews an existing application, investigates defects, communicates findings, and plans improvements. I worked with a React-based Cinema Finder application that displays cinema locations across Australia and New Zealand.
 
-Alternatively this repository will also be available via codesandbox so you can modify and view the code.
+## My contribution
 
-If running this application locally key scripts are
+The application was provided as an existing codebase. My task was to understand its structure, reproduce the reported problems, identify their root causes, and implement targeted corrections.
 
-- `yarn install` to install dependencies
-- `yarn start` to run the application in development mode (will auto-refresh the page when changes are made to the code)
-- `yarn build` to build a production version of the code, which can be hosted somewhere.
+During the simulation, I:
 
-# Key Terms
-- Latitude (lat) -90 through to +90. Representing south to north respectively.
-- Longitutde (lon or lng), -180 through to +180. Representing west to east respectively.
+- reviewed the application and its existing implementation;
+- investigated and fixed **three bugs** in the codebase;
+- used root cause analysis to correct the underlying logic rather than only treating visible symptoms;
+- checked data-processing and application behaviour after the changes;
+- used the existing automated tests to validate cinema totals and franchise breakdowns; and
+- considered possible future improvements to the application.
 
-# Key Dependencies
+This work strengthened my ability to enter an unfamiliar codebase, trace behaviour across components and data modules, make focused changes, and communicate the outcome clearly.
 
-This application utilises both MapLibre and Leaflet as mapping libraries, as you can toggle between them.
-The relavent code for both, are code-splitted out so it's required for both to be download by the browser.
+## Application overview
 
-- [MapLibre](https://maplibre.org/maplibre-gl-js-docs/api/)
-- [Leaflet](https://leafletjs.com/reference.html)
+Cinema Finder allows users to:
 
-Material UI is used as our main style library, utilising the default MUI theme.
-- [Material UI](https://mui.com/material-ui/)
+- browse cinemas located in Australia and New Zealand;
+- filter cinemas by country and franchise;
+- view cinema locations on an interactive map;
+- switch between MapLibre and Leaflet map implementations;
+- locate the nearest cinemas using browser geolocation; and
+- select a cinema from the list and navigate to its position on the map.
 
-React Icons is used for a handful of icons throughout the application.
-- [React Icons](https://react-icons.github.io/react-icons/)
+## Technologies used
+
+- React 18
+- JavaScript and JSX
+- Material UI
+- React Router
+- MapLibre GL and Leaflet
+- Turf.js
+- Lodash
+- Jest and React Testing Library
+- Git and GitHub
+
+## Skills demonstrated
+
+- Root cause analysis
+- Debugging and defect resolution
+- Software evaluation
+- Critical thinking
+- Working with an existing codebase
+- Development tools and version control
+- Automated testing
+- Written communication
+
+## Run the project locally
+
+### Prerequisites
+
+- [Node.js](https://nodejs.org/)
+- npm or [Yarn](https://yarnpkg.com/)
+
+### Installation
+
+```bash
+npm install
+npm start
+```
+
+The development server will start the application and reload it when source files change.
+
+### Tests
+
+```bash
+npm test -- --watchAll=false
+```
+
+## Certificate of completion
+
+The original certificate is also available as [completion_certificate.pdf](completion_certificate.pdf).
+
+![Datacom Software Development Job Simulation certificate](public/datacom-forage-certificate.png)
+
+## About the programme
+
+The Datacom virtual job simulation gave me practical insight into software review and debugging in a professional development context. Completing it confirmed my interest in solving complex software problems and contributing within a collaborative software development team.
+
+> This repository documents an educational job simulation completed through Forage. It is not an official Datacom product.
